@@ -7,8 +7,8 @@ author_profile: true
 
 ## 12/01/2026
 **Welcome to below AGU26 presentations and sessions related to our group!** <br />
-<img width="1512" height="846" alt="image" src="https://github.com/user-attachments/assets/dac31642-6dd5-4d04-8869-537edd0ec227" />
-
+<img width="1000" height="560" alt="image" src="https://github.com/user-attachments/assets/dac31642-6dd5-4d04-8869-537edd0ec227" />
+<br />
 
 ## 09/01/2026
 **Welcome new group member!** <br />
