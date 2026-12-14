@@ -5,6 +5,11 @@ permalink: /News/
 author_profile: true
 ---
 
+## 12/01/2026
+**Welcome to below AGU26 presentations and sessions related to our group!** <br />
+<img width="1512" height="846" alt="image" src="https://github.com/user-attachments/assets/dac31642-6dd5-4d04-8869-537edd0ec227" />
+
+
 ## 09/01/2026
 **Welcome new group member!** <br />
 [Dr. Cheng-Hsiang Chang](https://scholar.google.com/citations?user=eTEGHYkAAAAJ&hl=zh-TW) has joined our group as a postdoc. He will conduct research on aerosol, clouds, and their interactions. <br />
